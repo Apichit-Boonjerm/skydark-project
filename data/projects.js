@@ -4,7 +4,7 @@
 // tags: ["...", "..."] ป้ายหัวข้อของผลงาน (ข้อความเดียว หรือ { en, th }) แนะนำ 2-3 ป้ายต่อผลงาน
 // soon: true =ยังไม่เปิดให้ใช้ แสดงว่า Coming soon และกดไม่ได้ (ไม่ต้องใส่ url)
 const projects = [
-  { name: "THE Lottery Statistics", type: "app", tags: ["Lottery", "Statistics", "OCR"], url: "lottery/index.html",
+  { name: "THE Lottery Statistics", type: "app", tags: ["Lottery", "Statistics", "OCR"], url: "https://apichit-boonjerm.github.io/TH-LOTTERY-SKDPROJECT/",
     desc: { en: "Thai government lottery results with a prize checker you can use by scanning your ticket (OCR). Browse past draws by date range or year, see how often each 2-digit and 3-digit number has come up, check odd/even and moon-phase patterns, and get AI suggestions picked from historical statistics.", th: "ผลรางวัลสลากกินแบ่งรัฐบาลพร้อมตรวจรางวัล สแกนสลากด้วย OCR ได้ ดูย้อนหลังตามช่วงวันที่หรือรายปี ดูความถี่ของเลขท้าย 2 ตัวและเลข 3 ตัว สถิติคู่/คี่ ข้างขึ้น/ข้างแรม และให้ AI ช่วยเลือกเลขจากสถิติย้อนหลัง" } },
   { name: "Skydeal", type: "app", tags: ["Shopping", "Compare", "Best value"], soon: true, url: "projects/skydeal/index.html",
     desc: { en: "Add the products you are thinking of buying with price, review score, number of reviews and warranty. Skydeal scores each one from 0 to 100, ranks them, and explains why the top pick is the best value. Slide the balance between price and quality to match what matters to you.", th: "เพิ่มสินค้าที่คิดจะซื้อ พร้อมราคา คะแนนรีวิว จำนวนรีวิว และประกัน Skydeal จะให้คะแนน 0-100 จัดอันดับ และอธิบายเหตุผลว่าทำไมตัวที่คุ้มที่สุดถึงคุ้ม ปรับสไลเดอร์น้ำหนักระหว่างราคากับคุณภาพได้ตามที่คุณให้ความสำคัญ" } },
