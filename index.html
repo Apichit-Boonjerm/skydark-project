@@ -72,7 +72,7 @@
   .group.info { padding-bottom: 13vh; } /* ดันเนื้อหาขึ้นมากลางจอจริง (ไม่ใช่กลางพื้นที่ใต้หัวข้อ) */
   .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(4, minmax(0, 1fr)); } /* 4 คอลัมน์ ไล่แถวลงด้านล่าง */
   @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .card.add.extra { display: none; } }
-  @media (max-width: 520px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 520px) { .grid { gap: .75rem; } .card { padding: .9rem; } .card h3 { font-size: 1.05rem; } .card p { font-size: .85rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; } } /* มือถือยังคง 2 คอลัมน์ */
   .card.add { display: grid; place-items: center; min-height: 140px; background: transparent; border: 2px dashed #c4c9d2; box-shadow: none;
               animation: none; color: #9ca3af; font-size: 3rem; font-weight: 200; user-select: none; }
   .card { display: flex; flex-direction: column; padding: 1.5rem; border-radius: 16px; background: #fff; border: 1px solid #d1d5db; text-decoration: none; color: inherit;
